@@ -1,1 +1,363 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal Ludo - Official App Download</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --gold: #ffc107;
+      --bg-dark: #0f172a;
+      --card-bg: #1e293b;
+      --text-light: #f8fafc;
+      --text-muted: #94a3b8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Mukta', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #0f172a 100%);
+      color: var(--text-light);
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 20px 16px 40px;
+    }
+
+    .hero {
+      background: rgba(30, 41, 59, 0.85);
+      border: 1px solid rgba(255, 193, 7, 0.25);
+      border-radius: 24px;
+      padding: 36px 24px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      backdrop-filter: blur(10px);
+      margin-bottom: 24px;
+    }
+
+    .app-icon-wrap {
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 18px;
+      border-radius: 26px;
+      background: linear-gradient(145deg, #2563eb, #1e3a8a);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 12px 30px rgba(37, 99, 235, 0.4), inset 0 2px 4px rgba(255,255,255,0.3);
+      border: 3px solid var(--gold);
+    }
+
+    .ludo-svg {
+      width: 78px;
+      height: 78px;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #fff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 193, 7, 0.15);
+      color: var(--gold);
+      border: 1px solid rgba(255, 193, 7, 0.4);
+      padding: 4px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+      background: linear-gradient(to right, #ffffff, #fde047);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 18px;
+      max-width: 620px;
+      margin: 0 auto 24px;
+    }
+
+    .download-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background: linear-gradient(135deg, #22c55e, #15803d);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 20px;
+      font-weight: 700;
+      padding: 15px 34px;
+      border-radius: 16px;
+      box-shadow: 0 10px 28px rgba(34, 197, 94, 0.4);
+      transition: transform 0.2s, box-shadow 0.2s;
+      border: 2px solid #86efac;
+    }
+
+    .download-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 34px rgba(34, 197, 94, 0.55);
+    }
+
+    .download-meta {
+      margin-top: 12px;
+      font-size: 14px;
+      color: #cbd5e1;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 18px;
+      padding: 20px;
+    }
+
+    .card h3 {
+      color: var(--gold);
+      font-size: 19px;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card p {
+      color: #e2e8f0;
+      font-size: 15.5px;
+      text-align: justify;
+    }
+
+    .verify-box {
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      border-radius: 18px;
+      padding: 20px;
+      margin-bottom: 24px;
+    }
+
+    .verify-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .verify-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: #38bdf8;
+    }
+
+    .copy-btn {
+      background: #0284c7;
+      color: #fff;
+      border: none;
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .copy-btn:hover {
+      background: #0369a1;
+    }
+
+    .hash-code {
+      background: #020617;
+      color: #4ade80;
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-family: monospace;
+      font-size: 13.5px;
+      word-break: break-all;
+      border: 1px solid rgba(74, 222, 128, 0.25);
+    }
+
+    .steps-box {
+      background: var(--card-bg);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 18px;
+      padding: 22px;
+      margin-bottom: 24px;
+    }
+
+    .steps-box h2 {
+      font-size: 22px;
+      margin-bottom: 12px;
+      color: #fff;
+    }
+
+    .steps-list {
+      padding-left: 20px;
+      color: #e2e8f0;
+      font-size: 16.5px;
+    }
+
+    .steps-list li {
+      margin-bottom: 8px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 14px;
+      padding-top: 10px;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 28px; }
+      .subtitle { font-size: 16px; }
+      .download-btn { width: 100%; font-size: 18px; padding: 14px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <div class="app-icon-wrap">
+        <svg class="ludo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <rect x="0" y="0" width="42" height="42" fill="#dc2626"/>
+          <rect x="7" y="7" width="28" height="28" rx="4" fill="#ffffff"/>
+          <circle cx="15" cy="15" r="4" fill="#dc2626"/>
+          <circle cx="27" cy="15" r="4" fill="#dc2626"/>
+          <circle cx="15" cy="27" r="4" fill="#dc2626"/>
+          <circle cx="27" cy="27" r="4" fill="#dc2626"/>
+
+          <rect x="58" y="0" width="42" height="42" fill="#16a34a"/>
+          <rect x="65" y="7" width="28" height="28" rx="4" fill="#ffffff"/>
+          <circle cx="73" cy="15" r="4" fill="#16a34a"/>
+          <circle cx="85" cy="15" r="4" fill="#16a34a"/>
+          <circle cx="73" cy="27" r="4" fill="#16a34a"/>
+          <circle cx="85" cy="27" r="4" fill="#16a34a"/>
+
+          <rect x="0" y="58" width="42" height="42" fill="#2563eb"/>
+          <rect x="7" y="65" width="28" height="28" rx="4" fill="#ffffff"/>
+          <circle cx="15" cy="73" r="4" fill="#2563eb"/>
+          <circle cx="27" cy="73" r="4" fill="#2563eb"/>
+          <circle cx="15" cy="85" r="4" fill="#2563eb"/>
+          <circle cx="27" cy="85" r="4" fill="#2563eb"/>
+
+          <rect x="58" y="58" width="42" height="42" fill="#eab308"/>
+          <rect x="65" y="65" width="28" height="28" rx="4" fill="#ffffff"/>
+          <circle cx="73" cy="73" r="4" fill="#eab308"/>
+          <circle cx="85" cy="73" r="4" fill="#eab308"/>
+          <circle cx="73" cy="85" r="4" fill="#eab308"/>
+          <circle cx="85" cy="85" r="4" fill="#eab308"/>
+
+          <polygon points="42,42 58,42 50,50" fill="#16a34a"/>
+          <polygon points="58,42 58,58 50,50" fill="#eab308"/>
+          <polygon points="58,58 42,58 50,50" fill="#2563eb"/>
+          <polygon points="42,58 42,42 50,50" fill="#dc2626"/>
+        </svg>
+      </div>
+
+      <div class="badge">✓ Official Verified APK • v1.0.0</div>
+      <h1>Royal Ludo</h1>
+      <p class="subtitle">
+        आफ्ना साथी र परिवारसँग रमाइलो अनलाइन मल्टिप्लेयर लुडो, ६ मिनेटको फास्ट म्याच र स्नेक गेम एउटै एपमा खेल्नुहोस्।
+      </p>
+
+      <a href="https://github.com/royalludonepalonlinegame/Royal-Ludo-Nepal-Online-Match-/releases/download/v1.0.0/royal_ludo.1.apk" class="download-btn" download>
+        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"/>
+        </svg>
+        Download App (APK) • 32.2 MB
+      </a>
+
+      <div class="download-meta">
+        <span>📱 Platform: Android</span>
+        <span>📦 File: royal_ludo.1.apk</span>
+        <span>🛡️ Verified: Safe &amp; Secure</span>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>🎲 मल्टिप्लेयर लुडो</h3>
+        <p>रियल-टाइम अनलाइन म्याचमेकिङ र स्मार्ट बट सपोर्टसहित जुनसुकै बेला छिटो र सहज लुडो अनुभव लिनुहोस्।</p>
+      </div>
+      <div class="card">
+        <h3>⏱️ ६ मिनेटको टाइमर मोड</h3>
+        <p>छोटो समयमा रोमाञ्चक खेल खेल्न चाहनेहरूको लागि विशेष ६-मिनेटको टाइमरयुक्त फास्ट म्याच उपलब्ध छ।</p>
+      </div>
+      <div class="card">
+        <h3>🐍 स्नेक गेम मोड</h3>
+        <p>लुडोको साथसाथै अतिरिक्त मनोरञ्जनको लागि क्लासिक स्नेक गेम मोड पनि यसै एप भित्र समावेश गरिएको छ।</p>
+      </div>
+    </div>
+
+    <div class="verify-box">
+      <div class="verify-header">
+        <div class="verify-title">🔐 SHA-256 File Verification (Official Checksum)</div>
+        <button class="copy-btn" onclick="copyHash()" id="copyBtn">Copy SHA-256</button>
+      </div>
+      <div class="hash-code" id="shaHash">b4634314a2d3687762f21dccb5df8121306f0c935fab53b974271d02b9b85371</div>
+    </div>
+
+    <div class="steps-box">
+      <h2>📲 मोबाइलमा कसरी इन्स्टल गर्ने?</h2>
+      <ol class="steps-list">
+        <li>माथि रहेको हरियो <strong>Download App (APK)</strong> बटनमा थिचेर <code>royal_ludo.1.apk</code> डाउनलोड गर्नुहोस्।</li>
+        <li>डाउनलोड पूरा भएपछि फाइलमा क्लिक गर्नुहोस्।</li>
+        <li>मोबाइलले अनुमति मागेमा <strong>Settings → Allow from this source (Unknown Sources)</strong> अन गर्नुहोस्।</li>
+        <li>त्यसपछि <strong>Install</strong> बटनमा थिचेर एप खोल्नुहोस् र खेल्न सुरु गर्नुहोस्।</li>
+      </ol>
+    </div>
+
+    <footer>
+      © 2026 Royal Ludo Official • Release v1.0.0 (3dad97d)
+    </footer>
+  </div>
+
+  <script>
+    function copyHash() {
+      const hashText = document.getElementById('shaHash').innerText;
+      navigator.clipboard.writeText(hashText).then(() => {
+        const btn = document.getElementById('copyBtn');
+        btn.innerText = 'Copied ✓';
+        btn.style.background = '#16a34a';
+        setTimeout(() => {
+          btn.innerText = 'Copy SHA-256';
+          btn.style.background = '#0284c7';
+        }, 2000);
+      });
+    }
+  </script>
+</body>
+</html>
 
