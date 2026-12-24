@@ -3,25 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Royal Ludo - Official App Download</title>
+  <title>Royal Ludo - Official Download &amp; Wallet</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
       --gold: #ffc107;
-      --bg-dark: #0f172a;
       --card-bg: #1e293b;
       --text-light: #f8fafc;
       --text-muted: #94a3b8;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: 'Mukta', sans-serif;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Mukta', sans-serif; }
 
     body {
       background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #0f172a 100%);
@@ -30,219 +24,151 @@
       line-height: 1.6;
     }
 
-    .container {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 20px 16px 40px;
-    }
+    .container { max-width: 960px; margin: 0 auto; padding: 20px 16px 44px; }
 
     .hero {
-      background: rgba(30, 41, 59, 0.85);
+      background: rgba(30, 41, 59, 0.88);
       border: 1px solid rgba(255, 193, 7, 0.25);
       border-radius: 24px;
-      padding: 36px 24px;
+      padding: 32px 22px;
       text-align: center;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
-      backdrop-filter: blur(10px);
       margin-bottom: 24px;
     }
 
     .app-icon-wrap {
-      width: 112px;
-      height: 112px;
-      margin: 0 auto 18px;
-      border-radius: 26px;
+      width: 104px; height: 104px; margin: 0 auto 16px; border-radius: 24px;
       background: linear-gradient(145deg, #2563eb, #1e3a8a);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 12px 30px rgba(37, 99, 235, 0.4), inset 0 2px 4px rgba(255,255,255,0.3);
+      display: flex; align-items: center; justify-content: center;
       border: 3px solid var(--gold);
     }
 
-    .ludo-svg {
-      width: 78px;
-      height: 78px;
-      border-radius: 12px;
-      overflow: hidden;
-      background: #fff;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-    }
+    .ludo-svg { width: 72px; height: 72px; border-radius: 12px; background: #fff; }
 
     .badge {
-      display: inline-block;
-      background: rgba(255, 193, 7, 0.15);
-      color: var(--gold);
-      border: 1px solid rgba(255, 193, 7, 0.4);
-      padding: 4px 14px;
-      border-radius: 999px;
-      font-size: 14px;
-      font-weight: 600;
-      margin-bottom: 10px;
+      display: inline-block; background: rgba(255, 193, 7, 0.15); color: var(--gold);
+      border: 1px solid rgba(255, 193, 7, 0.4); padding: 4px 14px; border-radius: 999px;
+      font-size: 14px; font-weight: 700; margin-bottom: 10px;
     }
 
     h1 {
-      font-size: 36px;
-      font-weight: 800;
-      letter-spacing: 0.5px;
-      margin-bottom: 6px;
+      font-size: 34px; font-weight: 800; margin-bottom: 6px;
       background: linear-gradient(to right, #ffffff, #fde047);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
 
-    .subtitle {
-      color: var(--text-muted);
-      font-size: 18px;
-      max-width: 620px;
-      margin: 0 auto 24px;
-    }
+    .subtitle { color: var(--text-muted); font-size: 17px; max-width: 620px; margin: 0 auto 22px; }
 
     .download-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      background: linear-gradient(135deg, #22c55e, #15803d);
-      color: #ffffff;
-      text-decoration: none;
-      font-size: 20px;
-      font-weight: 700;
-      padding: 15px 34px;
-      border-radius: 16px;
-      box-shadow: 0 10px 28px rgba(34, 197, 94, 0.4);
-      transition: transform 0.2s, box-shadow 0.2s;
-      border: 2px solid #86efac;
-    }
-
-    .download-btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 14px 34px rgba(34, 197, 94, 0.55);
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      background: linear-gradient(135deg, #22c55e, #15803d); color: #fff;
+      text-decoration: none; font-size: 19px; font-weight: 700;
+      padding: 14px 32px; border-radius: 16px; border: 2px solid #86efac;
     }
 
     .download-meta {
-      margin-top: 12px;
-      font-size: 14px;
-      color: #cbd5e1;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 16px;
+      margin-top: 12px; font-size: 14px; color: #cbd5e1;
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 14px;
+    }
+
+    /* Wallet / Deposit & Withdraw Box */
+    .wallet-box {
+      background: var(--card-bg); border: 1px solid rgba(255, 193, 7, 0.25);
+      border-radius: 22px; padding: 22px; margin-bottom: 24px;
+    }
+
+    .wallet-top {
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 12px; margin-bottom: 16px;
+    }
+
+    .wallet-top h2 { font-size: 22px; color: var(--gold); }
+
+    .region-tabs, .mode-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    .tab-btn {
+      background: #0f172a; color: #e2e8f0; border: 1px solid rgba(255,255,255,0.14);
+      padding: 8px 16px; border-radius: 12px; font-size: 15px; font-weight: 700; cursor: pointer;
+    }
+
+    .tab-btn.active {
+      background: #eab308; color: #0f172a; border-color: #fde047;
+    }
+
+    .mode-tabs { margin-bottom: 16px; }
+
+    .form-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px; margin-bottom: 14px;
+    }
+
+    .field label { display: block; font-size: 14px; color: #cbd5e1; margin-bottom: 6px; }
+
+    .field input, .field select {
+      width: 100%; background: #0f172a; color: #fff;
+      border: 1px solid rgba(255,255,255,0.18); border-radius: 12px;
+      padding: 11px 13px; font-size: 16px;
+    }
+
+    .quick-amounts { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+
+    .amt-btn {
+      background: rgba(56, 189, 248, 0.14); color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 10px;
+      padding: 6px 14px; font-size: 14px; font-weight: 700; cursor: pointer;
+    }
+
+    .submit-btn {
+      width: 100%; background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      color: #fff; border: none; border-radius: 14px; padding: 13px;
+      font-size: 18px; font-weight: 700; cursor: pointer;
+    }
+
+    .status-msg {
+      margin-top: 12px; padding: 12px 14px; border-radius: 12px;
+      background: #020617; border: 1px solid rgba(74, 222, 128, 0.35);
+      color: #86efac; font-size: 14.5px; display: none;
     }
 
     .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 16px;
-      margin-bottom: 24px;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px; margin-bottom: 24px;
     }
 
-    .card {
-      background: var(--card-bg);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 18px;
-      padding: 20px;
+    .card, .verify-box, .steps-box {
+      background: var(--card-bg); border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 18px; padding: 20px; margin-bottom: 20px;
     }
 
-    .card h3 {
-      color: var(--gold);
-      font-size: 19px;
-      margin-bottom: 6px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .card p {
-      color: #e2e8f0;
-      font-size: 15.5px;
-      text-align: justify;
-    }
-
-    .verify-box {
-      background: rgba(15, 23, 42, 0.9);
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      border-radius: 18px;
-      padding: 20px;
-      margin-bottom: 24px;
-    }
+    .card h3 { color: var(--gold); font-size: 19px; margin-bottom: 6px; }
+    .card p { color: #e2e8f0; font-size: 15.5px; text-align: justify; }
 
     .verify-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 10px;
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 10px; margin-bottom: 10px;
     }
 
-    .verify-title {
-      font-size: 17px;
-      font-weight: 700;
-      color: #38bdf8;
-    }
+    .verify-title { font-size: 17px; font-weight: 700; color: #38bdf8; }
 
     .copy-btn {
-      background: #0284c7;
-      color: #fff;
-      border: none;
-      padding: 6px 14px;
-      border-radius: 8px;
-      font-size: 14px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-
-    .copy-btn:hover {
-      background: #0369a1;
+      background: #0284c7; color: #fff; border: none; padding: 6px 14px;
+      border-radius: 8px; font-size: 14px; font-weight: 600; cursor: pointer;
     }
 
     .hash-code {
-      background: #020617;
-      color: #4ade80;
-      padding: 12px 14px;
-      border-radius: 10px;
-      font-family: monospace;
-      font-size: 13.5px;
-      word-break: break-all;
-      border: 1px solid rgba(74, 222, 128, 0.25);
+      background: #020617; color: #4ade80; padding: 12px 14px; border-radius: 10px;
+      font-family: monospace; font-size: 13.5px; word-break: break-all;
     }
 
-    .steps-box {
-      background: var(--card-bg);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 18px;
-      padding: 22px;
-      margin-bottom: 24px;
-    }
+    .steps-box h2 { font-size: 21px; margin-bottom: 10px; }
+    .steps-list { padding-left: 20px; color: #e2e8f0; font-size: 16px; }
+    .steps-list li { margin-bottom: 6px; }
 
-    .steps-box h2 {
-      font-size: 22px;
-      margin-bottom: 12px;
-      color: #fff;
-    }
-
-    .steps-list {
-      padding-left: 20px;
-      color: #e2e8f0;
-      font-size: 16.5px;
-    }
-
-    .steps-list li {
-      margin-bottom: 8px;
-    }
-
-    footer {
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 14px;
-      padding-top: 10px;
-    }
+    footer { text-align: center; color: var(--text-muted); font-size: 14px; }
 
     @media (max-width: 600px) {
       h1 { font-size: 28px; }
-      .subtitle { font-size: 16px; }
-      .download-btn { width: 100%; font-size: 18px; padding: 14px 20px; }
+      .download-btn { width: 100%; }
     }
   </style>
 </head>
@@ -252,33 +178,9 @@
       <div class="app-icon-wrap">
         <svg class="ludo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
           <rect x="0" y="0" width="42" height="42" fill="#dc2626"/>
-          <rect x="7" y="7" width="28" height="28" rx="4" fill="#ffffff"/>
-          <circle cx="15" cy="15" r="4" fill="#dc2626"/>
-          <circle cx="27" cy="15" r="4" fill="#dc2626"/>
-          <circle cx="15" cy="27" r="4" fill="#dc2626"/>
-          <circle cx="27" cy="27" r="4" fill="#dc2626"/>
-
           <rect x="58" y="0" width="42" height="42" fill="#16a34a"/>
-          <rect x="65" y="7" width="28" height="28" rx="4" fill="#ffffff"/>
-          <circle cx="73" cy="15" r="4" fill="#16a34a"/>
-          <circle cx="85" cy="15" r="4" fill="#16a34a"/>
-          <circle cx="73" cy="27" r="4" fill="#16a34a"/>
-          <circle cx="85" cy="27" r="4" fill="#16a34a"/>
-
           <rect x="0" y="58" width="42" height="42" fill="#2563eb"/>
-          <rect x="7" y="65" width="28" height="28" rx="4" fill="#ffffff"/>
-          <circle cx="15" cy="73" r="4" fill="#2563eb"/>
-          <circle cx="27" cy="73" r="4" fill="#2563eb"/>
-          <circle cx="15" cy="85" r="4" fill="#2563eb"/>
-          <circle cx="27" cy="85" r="4" fill="#2563eb"/>
-
           <rect x="58" y="58" width="42" height="42" fill="#eab308"/>
-          <rect x="65" y="65" width="28" height="28" rx="4" fill="#ffffff"/>
-          <circle cx="73" cy="73" r="4" fill="#eab308"/>
-          <circle cx="85" cy="73" r="4" fill="#eab308"/>
-          <circle cx="73" cy="85" r="4" fill="#eab308"/>
-          <circle cx="85" cy="85" r="4" fill="#eab308"/>
-
           <polygon points="42,42 58,42 50,50" fill="#16a34a"/>
           <polygon points="58,42 58,58 50,50" fill="#eab308"/>
           <polygon points="58,58 42,58 50,50" fill="#2563eb"/>
@@ -289,74 +191,175 @@
       <div class="badge">✓ Official Verified APK • v1.0.0</div>
       <h1>Royal Ludo</h1>
       <p class="subtitle">
-        आफ्ना साथी र परिवारसँग रमाइलो अनलाइन मल्टिप्लेयर लुडो, ६ मिनेटको फास्ट म्याच र स्नेक गेम एउटै एपमा खेल्नुहोस्।
+        आफ्ना साथी र परिवारसँग अनलाइन मल्टिप्लेयर लुडो, ६ मिनेटको फास्ट म्याच र स्नेक गेम खेल्नुहोस्।
       </p>
 
-      <a href="https://github.com/royalludonepalonlinegame/Royal-Ludo-Nepal-Online-Match-/releases/download/%E2%80%8Bv1.0.0/royal_ludo.1.apk" class="download-btn" download="royal_ludo.1.apk">
-        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"/>
-        </svg>
-        Download App (APK) • 32.2 MB
+      <a
+        href="https://github.com/royalludonepalonlinegame/Royal-Ludo-Nepal-Online-Match-/releases/download/%E2%80%8Bv1.0.0/royal_ludo.2.apk"
+        class="download-btn"
+        download="royal_ludo.2.apk"
+      >
+        Download App (APK)
       </a>
 
       <div class="download-meta">
-        <span>📱 Platform: Android</span>
-        <span>📦 File: royal_ludo.1.apk</span>
-        <span>🛡️ Verified: Safe &amp; Secure</span>
+        <span>📱 Android</span>
+        <span>📦 royal_ludo.2.apk</span>
+        <span>🛡️ Verified SHA-256</span>
       </div>
+    </div>
+
+    <!-- Deposit & Withdraw Menu -->
+    <div class="wallet-box" id="wallet">
+      <div class="wallet-top">
+        <h2>💳 Deposit &amp; Withdraw Menu (Min 100)</h2>
+        <div class="region-tabs">
+          <button type="button" class="tab-btn active" id="tabNP" onclick="setRegion('NP')">🇳🇵 Nepal (NPR)</button>
+          <button type="button" class="tab-btn" id="tabIN" onclick="setRegion('IN')">🇮🇳 India (INR)</button>
+        </div>
+      </div>
+
+      <div class="mode-tabs">
+        <button type="button" class="tab-btn active" id="modeDeposit" onclick="setMode('Deposit')">Deposit</button>
+        <button type="button" class="tab-btn" id="modeWithdraw" onclick="setMode('Withdraw')">Withdraw</button>
+      </div>
+
+      <form onsubmit="submitWallet(event)">
+        <div class="form-grid">
+          <div class="field">
+            <label for="method">Payment Method</label>
+            <select id="method" required></select>
+          </div>
+          <div class="field">
+            <label for="accountId" id="accountLabel">eSewa / Khalti ID वा मोबाइल नम्बर</label>
+            <input type="text" id="accountId" placeholder="98xxxxxxxx" required>
+          </div>
+          <div class="field">
+            <label for="amount" id="amountLabel">Amount (Min 100 NPR)</label>
+            <input type="number" id="amount" min="100" value="100" required>
+          </div>
+        </div>
+
+        <div class="quick-amounts">
+          <button type="button" class="amt-btn" onclick="setAmount(100)">100</button>
+          <button type="button" class="amt-btn" onclick="setAmount(500)">500</button>
+          <button type="button" class="amt-btn" onclick="setAmount(1000)">1000</button>
+          <button type="button" class="amt-btn" onclick="setAmount(2000)">2000</button>
+        </div>
+
+        <button type="submit" class="submit-btn" id="submitBtn">Continue Deposit (100 NPR)</button>
+      </form>
+
+      <div class="status-msg" id="statusMsg"></div>
     </div>
 
     <div class="grid">
       <div class="card">
         <h3>🎲 मल्टिप्लेयर लुडो</h3>
-        <p>रियल-टाइम अनलाइन म्याचमेकिङ र स्मार्ट बट सपोर्टसहित जुनसुकै बेला छिटो र सहज लुडो अनुभव लिनुहोस्।</p>
+        <p>रियल-टाइम अनलाइन म्याचमेकिङ र स्मार्ट बट सपोर्टसहित सहज लुडो अनुभव।</p>
       </div>
       <div class="card">
         <h3>⏱️ ६ मिनेटको टाइमर मोड</h3>
-        <p>छोटो समयमा रोमाञ्चक खेल खेल्न चाहनेहरूको लागि विशेष ६-मिनेटको टाइमरयुक्त फास्ट म्याच उपलब्ध छ।</p>
+        <p>छोटो समयमा रोमाञ्चक खेल खेल्न चाहनेहरूको लागि विशेष ६-मिनेटको म्याच।</p>
       </div>
       <div class="card">
         <h3>🐍 स्नेक गेम मोड</h3>
-        <p>लुडोको साथसाथै अतिरिक्त मनोरञ्जनको लागि क्लासिक स्नेक गेम मोड पनि यसै एप भित्र समावेश गरिएको छ।</p>
+        <p>लुडोसँगै अतिरिक्त मनोरञ्जनको लागि क्लासिक स्नेक गेम मोड।</p>
       </div>
     </div>
 
     <div class="verify-box">
       <div class="verify-header">
-        <div class="verify-title">🔐 SHA-256 File Verification (Official Checksum)</div>
+        <div class="verify-title">🔐 SHA-256 File Verification</div>
         <button class="copy-btn" onclick="copyHash()" id="copyBtn">Copy SHA-256</button>
       </div>
-      <div class="hash-code" id="shaHash">b4634314a2d3687762f21dccb5df8121306f0c935fab53b974271d02b9b85371</div>
+      <div class="hash-code" id="shaHash">059a24327a43c2f35b85c5df1a87f5f6be7aafec257c9e0c6f2ab9dfeb3ec92a</div>
     </div>
 
     <div class="steps-box">
-      <h2>📲 मोबाइलमा कसरी इन्स्टल गर्ने?</h2>
+      <h2>📲 कसरी इन्स्टल गर्ने?</h2>
       <ol class="steps-list">
-        <li>माथि रहेको हरियो <strong>Download App (APK)</strong> बटनमा थिचेर <code>royal_ludo.1.apk</code> डाउनलोड गर्नुहोस्।</li>
-        <li>डाउनलोड पूरा भएपछि फाइलमा क्लिक गर्नुहोस्।</li>
-        <li>मोबाइलले अनुमति मागेमा <strong>Settings → Allow from this source (Unknown Sources)</strong> अन गर्नुहोस्।</li>
-        <li>त्यसपछि <strong>Install</strong> बटनमा थिचेर एप खोल्नुहोस् र खेल्न सुरु गर्नुहोस्।</li>
+        <li><strong>Download App (APK)</strong> बटन थिचेर <code>royal_ludo.2.apk</code> डाउनलोड गर्नुहोस्।</li>
+        <li>अनुमति मागेमा <strong>Allow from this source</strong> अन गरेर <strong>Install</strong> गर्नुहोस्।</li>
       </ol>
     </div>
 
-    <footer>
-      © 2026 Royal Ludo Official • Release v1.0.0 (3dad97d)
-    </footer>
+    <footer>© 2026 Royal Ludo Official • Release v1.0.0</footer>
   </div>
 
   <script>
+    let region = 'NP';
+    let mode = 'Deposit';
+
+    const methodsByRegion = {
+      NP: ['eSewa', 'Khalti'],
+      IN: ['PhonePe']
+    };
+
+    function setRegion(nextRegion) {
+      region = nextRegion;
+      document.getElementById('tabNP').classList.toggle('active', region === 'NP');
+      document.getElementById('tabIN').classList.toggle('active', region === 'IN');
+
+      const select = document.getElementById('method');
+      select.innerHTML = methodsByRegion[region]
+        .map(m => `<option value="${m}">${m}</option>`)
+        .join('');
+
+      const currency = region === 'NP' ? 'NPR' : 'INR';
+      document.getElementById('accountLabel').innerText =
+        region === 'NP' ? 'eSewa / Khalti ID वा मोबाइल नम्बर' : 'PhonePe UPI ID वा मोबाइल नम्बर';
+      document.getElementById('accountId').placeholder =
+        region === 'NP' ? '98xxxxxxxx' : 'name@ybl वा 9xxxxxxxxx';
+      document.getElementById('amountLabel').innerText = `Amount (Min 100 ${currency})`;
+      updateSubmitLabel();
+    }
+
+    function setMode(nextMode) {
+      mode = nextMode;
+      document.getElementById('modeDeposit').classList.toggle('active', mode === 'Deposit');
+      document.getElementById('modeWithdraw').classList.toggle('active', mode === 'Withdraw');
+      updateSubmitLabel();
+    }
+
+    function setAmount(val) {
+      document.getElementById('amount').value = val;
+      updateSubmitLabel();
+    }
+
+    function updateSubmitLabel() {
+      const currency = region === 'NP' ? 'NPR' : 'INR';
+      const amt = Math.max(100, Number(document.getElementById('amount').value || 100));
+      document.getElementById('submitBtn').innerText = `Continue ${mode} (${amt} ${currency})`;
+    }
+
+    function submitWallet(e) {
+      e.preventDefault();
+      const method = document.getElementById('method').value;
+      const account = document.getElementById('accountId').value.trim();
+      const amt = Number(document.getElementById('amount').value);
+      const currency = region === 'NP' ? 'NPR' : 'INR';
+
+      if (amt < 100) return;
+
+      const box = document.getElementById('statusMsg');
+      box.style.display = 'block';
+      box.innerText =
+        `Request Prepared: ${mode} ${amt} ${currency} via ${method} (${account}). ` +
+        `लाइभ भुक्तानीको लागि आफ्नो सर्भर/गेटवे API यहाँ जोड्नुहोस्।`;
+    }
+
     function copyHash() {
       const hashText = document.getElementById('shaHash').innerText;
       navigator.clipboard.writeText(hashText).then(() => {
         const btn = document.getElementById('copyBtn');
         btn.innerText = 'Copied ✓';
-        btn.style.background = '#16a34a';
-        setTimeout(() => {
-          btn.innerText = 'Copy SHA-256';
-          btn.style.background = '#0284c7';
-        }, 2000);
+        setTimeout(() => { btn.innerText = 'Copy SHA-256'; }, 2000);
       });
     }
+
+    document.getElementById('amount').addEventListener('input', updateSubmitLabel);
+    setRegion('NP');
   </script>
 </body>
 </html>
